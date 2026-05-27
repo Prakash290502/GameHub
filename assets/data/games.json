@@ -1,0 +1,231 @@
+{
+  "banners": [
+    {
+      "id": "b1",
+      "title": "New Season Live",
+      "subtitle": "Ranked playlists and fresh maps",
+      "imageUrl": "https://loremflickr.com/800/400/video-game,esports?lock=601"
+    },
+    {
+      "id": "b2",
+      "title": "Co-op Weekend",
+      "subtitle": "Team up with friends online",
+      "imageUrl": "https://loremflickr.com/800/400/video-game,esports?lock=602"
+    },
+    {
+      "id": "b3",
+      "title": "Indie Spotlight",
+      "subtitle": "Hand-picked games to try tonight",
+      "imageUrl": "https://loremflickr.com/800/400/video-game,esports?lock=603"
+    }
+  ],
+  "categories": [
+    {
+      "id": "c1",
+      "name": "Action",
+      "icon": "sports_esports"
+    },
+    {
+      "id": "c2",
+      "name": "RPG",
+      "icon": "auto_awesome"
+    },
+    {
+      "id": "c3",
+      "name": "Sports",
+      "icon": "sports_soccer"
+    },
+    {
+      "id": "c4",
+      "name": "Puzzle",
+      "icon": "extension"
+    },
+    {
+      "id": "c5",
+      "name": "Racing",
+      "icon": "directions_car"
+    },
+    {
+      "id": "c6",
+      "name": "Strategy",
+      "icon": "psychology"
+    }
+  ],
+  "games": [
+    {
+      "id": "g1",
+      "title": "Neon Drift",
+      "category": "Racing",
+      "rating": 4.6,
+      "reviews": 12840,
+      "accessType": "Free to Play",
+      "players": "1-4 Online",
+      "playtime": "~15 hrs",
+      "downloadSize": "4.8 GB",
+      "isFeatured": true,
+      "isTrending": true,
+      "imageUrl": "https://loremflickr.com/600/800/racing-game,video-game?lock=301",
+      "bannerUrl": "https://loremflickr.com/1200/600/racing-game,gaming?lock=401",
+      "description": "High-speed arcade racing through a neon-soaked metropolis.",
+      "fullDescription": "Neon Drift drops you into a futuristic city where every corner is a chance to chain drifts and boost through glowing districts. The handling is tuned for responsive arcade play\u2014easy to pick up, deep enough to master line choice and nitro timing.\n\nRace across 24 tracks at day and night, unlock body kits and underglow, and climb online time-trial boards. Split-screen support makes it a solid couch co-op pick, while the electronic soundtrack shifts with your speed.\n\nIncludes seasonal track rotations and weekly challenge events. Full single-player career with no always-online requirement.",
+      "screenshots": [
+        "https://loremflickr.com/1280/720/racing-game,gameplay?lock=510",
+        "https://loremflickr.com/1280/720/racing-game,gameplay?lock=511",
+        "https://loremflickr.com/1280/720/racing-game,gameplay?lock=512",
+        "https://loremflickr.com/1280/720/racing-game,gameplay?lock=513"
+      ],
+      "developer": "Pulse Studio",
+      "releaseDate": "2024-09-12",
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Iron Citadel",
+      "category": "RPG",
+      "rating": 4.8,
+      "reviews": 22100,
+      "accessType": "Hub Premium",
+      "players": "Single Player",
+      "playtime": "~40 hrs",
+      "downloadSize": "62 GB",
+      "isFeatured": true,
+      "isTrending": false,
+      "imageUrl": "https://loremflickr.com/600/800/rpg-game,video-game?lock=302",
+      "bannerUrl": "https://loremflickr.com/1200/600/rpg-game,gaming?lock=402",
+      "description": "Tactical party RPG set in a crumbling fortress on the frontier.",
+      "fullDescription": "Iron Citadel tells the story of a mercenary company hired to retake a mountain stronghold overrun by cultists and war machines. Combat is turn-based with elevation, cover, and combo skills that reward planning over button mashing.\n\nRecruit specialists, craft gear from salvaged parts, and make choices that change which districts you can access. The citadel itself is a hub you restore room by room\u2014blacksmith, library, war room\u2014unlocking new tactics and lore codex entries.\n\n40+ hours in the main campaign, optional roguelike delve mode, and New Game+ with remixed enemy formations. Fully voiced key scenes and controller support on all platforms.",
+      "screenshots": [
+        "https://loremflickr.com/1280/720/rpg-game,gameplay?lock=520",
+        "https://loremflickr.com/1280/720/rpg-game,gameplay?lock=521",
+        "https://loremflickr.com/1280/720/rpg-game,gameplay?lock=522",
+        "https://loremflickr.com/1280/720/rpg-game,gameplay?lock=523"
+      ],
+      "developer": "Northwind Games",
+      "releaseDate": "2025-01-20",
+      "platforms": [
+        "PC",
+        "Switch"
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Skyline Strikers",
+      "category": "Action",
+      "rating": 4.3,
+      "reviews": 8900,
+      "accessType": "Free to Play",
+      "players": "1-3 Co-op Online",
+      "playtime": "Ongoing",
+      "downloadSize": "12 GB",
+      "isFeatured": false,
+      "isTrending": true,
+      "imageUrl": "https://loremflickr.com/600/800/shooter-game,video-game?lock=303",
+      "bannerUrl": "https://loremflickr.com/1200/600/shooter-game,gaming?lock=403",
+      "description": "Co-op shooter on floating platforms above the clouds.",
+      "fullDescription": "Skyline Strikers is a fast three-player co-op shooter where squads defend aerial platforms from waves of drones and raiders. Movement is built around dashes, grappling between islands, and synchronized ultimate abilities.\n\nPick from six classes\u2014Vanguard, Sniper, Engineer, and more\u2014each with a skill tree that changes how you support the team. Missions rotate daily with modifiers like low gravity or lightning storms.\n\nCross-play enabled between PC and mobile where supported. Ranked seasons run quarterly with cosmetic unlocks earned through play\u2014no pay-to-win stats.",
+      "screenshots": [
+        "https://loremflickr.com/1280/720/shooter-game,gameplay?lock=530",
+        "https://loremflickr.com/1280/720/shooter-game,gameplay?lock=531",
+        "https://loremflickr.com/1280/720/shooter-game,gameplay?lock=532",
+        "https://loremflickr.com/1280/720/shooter-game,gameplay?lock=533"
+      ],
+      "developer": "Cloud Nine Interactive",
+      "releaseDate": "2023-11-05",
+      "platforms": [
+        "PC",
+        "Mobile"
+      ]
+    },
+    {
+      "id": "g4",
+      "title": "Tile Garden",
+      "category": "Puzzle",
+      "rating": 4.5,
+      "reviews": 5400,
+      "accessType": "Included in Hub",
+      "players": "Single Player",
+      "playtime": "~12 hrs",
+      "downloadSize": "890 MB",
+      "isFeatured": true,
+      "isTrending": true,
+      "imageUrl": "https://loremflickr.com/600/800/puzzle-game,video-game?lock=304",
+      "bannerUrl": "https://loremflickr.com/1200/600/puzzle-game,gaming?lock=404",
+      "description": "Calm match-and-grow puzzles in a hand-painted garden.",
+      "fullDescription": "Tile Garden blends classic tile-matching with light garden-building metagame. Clear boards to earn seeds, plant themed biomes\u2014bonsai grove, desert succulents, moonlit pond\u2014and unlock new puzzle mechanics tied to each zone.\n\nThere is no timer pressure in the main mode; optional star challenges add constraints for players who want more bite. Daily serene puzzles and a photo mode let you share your garden layout.\n\nPerfect for short sessions on phone or Switch handheld. Offline play supported after first launch. Colorblind-friendly palettes and adjustable UI scale included.",
+      "screenshots": [
+        "https://loremflickr.com/1280/720/puzzle-game,gameplay?lock=540",
+        "https://loremflickr.com/1280/720/puzzle-game,gameplay?lock=541",
+        "https://loremflickr.com/1280/720/puzzle-game,gameplay?lock=542",
+        "https://loremflickr.com/1280/720/puzzle-game,gameplay?lock=543"
+      ],
+      "developer": "Quiet Leaf",
+      "releaseDate": "2024-04-18",
+      "platforms": [
+        "Mobile",
+        "Switch"
+      ]
+    },
+    {
+      "id": "g5",
+      "title": "Frontline Tactics",
+      "category": "Strategy",
+      "rating": 4.2,
+      "reviews": 3100,
+      "accessType": "Hub Premium",
+      "players": "1-2 Hotseat",
+      "playtime": "~25 hrs",
+      "downloadSize": "18 GB",
+      "isFeatured": false,
+      "isTrending": false,
+      "imageUrl": "https://loremflickr.com/600/800/strategy-game,video-game?lock=305",
+      "bannerUrl": "https://loremflickr.com/1200/600/strategy-game,gaming?lock=405",
+      "description": "Turn-based tactics with destructible battlefields.",
+      "fullDescription": "Frontline Tactics focuses on small-unit engagements where terrain destruction matters. Walls crumble, forests burn, and ice bridges can collapse under heavy units\u2014forcing you to adapt each turn.\n\nCommand squads of 4\u20136 soldiers with distinct perk trees, overwatch, suppression, and morale. The campaign spans three fronts with branching mission choices; failing objectives can lock off optional gear but never soft-lock the story.\n\nIncludes map editor and community workshop support on PC. Hotseat multiplayer for two players on one device. Skirmish generators for endless replay.",
+      "screenshots": [
+        "https://loremflickr.com/1280/720/strategy-game,gameplay?lock=550",
+        "https://loremflickr.com/1280/720/strategy-game,gameplay?lock=551",
+        "https://loremflickr.com/1280/720/strategy-game,gameplay?lock=552",
+        "https://loremflickr.com/1280/720/strategy-game,gameplay?lock=553"
+      ],
+      "developer": "Hex Command",
+      "releaseDate": "2022-08-30",
+      "platforms": [
+        "PC"
+      ]
+    },
+    {
+      "id": "g6",
+      "title": "Court Kings 26",
+      "category": "Sports",
+      "rating": 4.1,
+      "reviews": 15600,
+      "accessType": "Hub Premium",
+      "players": "1-4 Local & Online",
+      "playtime": "~60 hrs",
+      "downloadSize": "95 GB",
+      "isFeatured": false,
+      "isTrending": true,
+      "imageUrl": "https://loremflickr.com/600/800/basketball-game,video-game?lock=306",
+      "bannerUrl": "https://loremflickr.com/1200/600/basketball-game,gaming?lock=406",
+      "description": "Basketball sim with deep career mode and online leagues.",
+      "fullDescription": "Court Kings 26 is the annual basketball simulation built around fluid on-court animation and a revamped career path. Create a prospect, navigate draft combine, manage team chemistry, and shape locker-room dynamics through dialogue choices.\n\nMyCourt returns with more customization; PlayNow and online ranked use updated physics and defensive AI. Commentary teams rotate by conference, and classic teams are included at launch.\n\nPeriodic roster updates keep leagues current. Supports 4K at 60fps on current-gen consoles. Local co-op franchise mode for two managers on one console.",
+      "screenshots": [
+        "https://loremflickr.com/1280/720/basketball-game,gameplay?lock=560",
+        "https://loremflickr.com/1280/720/basketball-game,gameplay?lock=561",
+        "https://loremflickr.com/1280/720/basketball-game,gameplay?lock=562",
+        "https://loremflickr.com/1280/720/basketball-game,gameplay?lock=563"
+      ],
+      "developer": "Arena Sports",
+      "releaseDate": "2025-09-01",
+      "platforms": [
+        "PlayStation",
+        "Xbox",
+        "PC"
+      ]
+    }
+  ]
+}
